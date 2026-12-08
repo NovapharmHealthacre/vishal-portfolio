@@ -18,7 +18,7 @@ if (facts.entityIds?.organization !== company.id) failures.push('facts.json Orga
 if (facts.entityIds?.organizationWebsite !== company.websiteId) failures.push('facts.json corporate Website id drifted');
 
 const sitemap = read('sitemap.xml');
-for (const forbidden of ['<priority>', '<changefreq>', '/404.html', '/about.html', '/companies.html', '/essays.html', '/profiles.html', '/publications.html']) {
+for (const forbidden of ['<priority>', '<changefreq>', '<image:title>', '<image:caption>', '<image:geo_location>', '<image:license>', '/404.html', '/about.html', '/companies.html', '/essays.html', '/profiles.html', '/publications.html']) {
   if (sitemap.includes(forbidden)) failures.push(`sitemap contains forbidden value ${forbidden}`);
 }
 const urls = [...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>[\s\S]*?<\/url>/g)].map((match) => ({
