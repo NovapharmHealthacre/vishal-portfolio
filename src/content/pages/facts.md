@@ -40,7 +40,9 @@ See [Media and Publications](/media/) for the original English and Japanese publ
 
 - [Companies House officer record](https://find-and-update.company-information.service.gov.uk/officers/GCJvCvEf20rHFbzF_T9LKAGEJic/appointments) independently connects Vishal Om Prakash Chakravarty with NOVAPHARM HEALTHCARE LTD.
 - [iPHEX 2026 official overseas delegates list](https://iphex-india.com/exhibition/overseasdelegates_participating_list_2026) independently connects Vishal Om Prakash Chakravarty with NovaPharm Healthcare Ltd.
-- The [Yakuji Nippo series](https://www.yakuji.co.jp/entry136963.html) and [Pharmaceutical Commerce](https://www.pharmaceuticalcommerce.com/view/why-onshoring-alone-wont-secure-pharma-supply-chains) publish named author profiles for Vishal Chakravarty.
+- The [Yakuji Nippo series](https://www.yakuji.co.jp/entry136963.html) and [Pharmaceutical Commerce](https://www.pharmaceuticalcommerce.com/authors/vishal-chakravarty) publish named author records for Vishal Chakravarty.
+
+- [The Global CEO Awards finalists list](https://www.theglobalceoawards.com/shortlist/finalists) lists Vishal Chakravarty of NovaPharm Healthcare in the Global CEO of the Year Award category as of 8 December 2026. This is finalist status, not an award win. [Nominee profile](https://www.theglobalceoawards.com/vote/n/332553).
 
 ## Selected industry participation
 
