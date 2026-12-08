@@ -140,11 +140,13 @@ for (const file of htmlFiles) {
       'https://www.wikidata.org/wiki/Q137660690',
       'https://find-and-update.company-information.service.gov.uk/officers/GCJvCvEf20rHFbzF_T9LKAGEJic/appointments',
       'https://novapharmhealthcare.com/leadership/vishal-chakravarty/',
+      'https://www.pharmaceuticalcommerce.com/authors/vishal-chakravarty',
     ]) {
       if (!person.sameAs?.includes(sameAs)) failures.push(`${rel}: Person sameAs missing ${sameAs}`);
     }
     if (person.hasOccupation?.name !== 'Chief Executive Officer') failures.push(`${rel}: Person occupation is incomplete`);
     const personSubjectUrls = (person.subjectOf ?? []).map((item) => item.url);
+    if (!personSubjectUrls.includes('https://www.theglobalceoawards.com/vote/n/332553')) failures.push(`${rel}: Person subjectOf is missing the dated nominee evidence`);
     if (!personSubjectUrls.includes('https://iphex-india.com/exhibition/overseasdelegates_participating_list_2026')) failures.push(`${rel}: Person subjectOf is missing the independent iPHEX record`);
     if (!personSubjectUrls.includes('https://www.pharmaceuticalcommerce.com/view/why-onshoring-alone-wont-secure-pharma-supply-chains')) failures.push(`${rel}: Person subjectOf is missing Pharmaceutical Commerce evidence`);
     if (!personSubjectUrls.includes('https://www.yakuji.co.jp/entry136963.html')) failures.push(`${rel}: Person subjectOf is missing Yakuji Nippo evidence`);

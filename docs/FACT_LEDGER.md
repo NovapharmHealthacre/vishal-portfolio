@@ -52,6 +52,13 @@ Verification date for public-record checks: 22 August 2026. Executive-designatio
 | E-004 | Entity | The personal WebSite is published by Vishal, not NovaPharm. | VERIFIED_CURRENT | Site scope and editorial ownership | 14 Jul 2026 | 14 Jul 2026 | Yes | Personal WebSite publisher → Vishal Person | Personal essays remain authored and published by Vishal. | Home, thinking, essays, schema |
 | E-005 | Entity | Public and structured executive designation is Chief Executive Officer while founder status is represented separately. | VERIFIED_CURRENT | Owner-approved designation and Schema.org relationship model | 30 Jul 2026 | 30 Jul 2026 | Yes | Chief Executive Officer | Visible role uses Chief Executive Officer; Organization founder → Person and visible governance copy carry the founder relationship. | Visible identity, Person schema |
 
+## Additional public evidence reviewed 8 December 2026
+
+| ID | Subject | Exact claim under review | Status | Source | Source date | Last verified | Public-safe | Approved wording | Notes / contradiction | Intended pages |
+|---|---|---|---|---|---|---|---|---|---|---|
+| E-006 | Entity | Pharmaceutical Commerce maintains a dedicated author profile for Vishal Chakravarty. | VERIFIED_CURRENT | https://www.pharmaceuticalcommerce.com/authors/vishal-chakravarty | Accessed 8 Dec 2026 | 8 Dec 2026 | Yes | Pharmaceutical Commerce author profile | Publisher names him and NovaPharm; use as identity reference, not proof of independent biographical coverage. | Media, facts, Person schema |
+| M-005 | Media | The Global CEO Awards lists Vishal Chakravarty as finalist in the Global CEO of the Year Award category. | VERIFIED_CURRENT | https://www.theglobalceoawards.com/shortlist/finalists and https://www.theglobalceoawards.com/vote/n/332553 | Accessed 8 Dec 2026 | 8 Dec 2026 | Yes | Listed as a finalist as of 8 December 2026. | Dated organiser listing only; never imply a win or independent endorsement. Recheck after award event. | Media, facts, Person subjectOf |
+
 ## Controlled publication rules
 
 1. Visible copy, metadata, JSON-LD, feeds and machine-readable fact files must agree with this ledger.

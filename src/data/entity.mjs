@@ -1,5 +1,5 @@
 export const verificationDate = '2026-10-04';
-export const profileModifiedDate = '2026-10-04';
+export const profileModifiedDate = '2026-12-08';
 
 export const site = Object.freeze({
   id: 'https://vishal.novapharmhealthcare.com/#website',
@@ -13,6 +13,7 @@ export const site = Object.freeze({
   correctionEmail: 'vishal@novapharmhealthcare.com',
   linkedIn: 'https://www.linkedin.com/in/vishal-chakravarty',
   wikidata: 'https://www.wikidata.org/wiki/Q137660690',
+  pharmaceuticalCommerceAuthor: 'https://www.pharmaceuticalcommerce.com/authors/vishal-chakravarty',
   companiesHousePerson:
     'https://find-and-update.company-information.service.gov.uk/officers/GCJvCvEf20rHFbzF_T9LKAGEJic/appointments',
   companyProfile: 'https://novapharmhealthcare.com/leadership/vishal-chakravarty/',
@@ -45,7 +46,7 @@ export const person = Object.freeze({
     width: 1440,
     height: 1440,
   },
-  sameAs: [site.linkedIn, site.wikidata, site.companiesHousePerson, site.companyProfile],
+  sameAs: [site.linkedIn, site.wikidata, site.companiesHousePerson, site.companyProfile, site.pharmaceuticalCommerceAuthor],
   knowsAbout: [
     'Pharmaceutical entrepreneurship',
     'Pharmaceutical market access',
@@ -305,6 +306,15 @@ export const publicFacts = Object.freeze([
     pages: ['/media/', '/facts/'],
   },
 ]);
+
+export const externalRecognition = Object.freeze({
+  label: 'Global CEO of the Year Award finalist',
+  organiser: 'The Global CEO Awards',
+  status: 'Finalist listing as of 8 December 2026',
+  verifiedDate: '2026-12-08',
+  sourceUrl: 'https://www.theglobalceoawards.com/shortlist/finalists',
+  nomineeUrl: 'https://www.theglobalceoawards.com/vote/n/332553',
+});
 
 export const statusLabels = Object.freeze({
   VERIFIED_CURRENT: 'Current · verified',

@@ -44,6 +44,7 @@ const requiredPersonSameAs = [
   site.wikidata,
   site.companiesHousePerson,
   site.companyProfile,
+  site.pharmaceuticalCommerceAuthor,
 ];
 if (
   person.sameAs.length !== requiredPersonSameAs.length ||

@@ -11,9 +11,16 @@ public: true
 
 The Yakuji Nippo series examines UK–EU pharmaceutical market access and compliance after Brexit. Pharmaceutical Commerce contributions focus on resilient pharmaceutical supply and the boundary between package-level traceability and upstream continuity intelligence.
 
-Each link opens the original publisher record.
+Each link opens the original publisher record. [Pharmaceutical Commerce author profile](https://www.pharmaceuticalcommerce.com/authors/vishal-chakravarty).
 
 {{PUBLICATION_RECORD}}
+
+## Industry recognition
+
+As of 8 December 2026, The Global CEO Awards lists Vishal Chakravarty of NovaPharm Healthcare as a finalist in the Global CEO of the Year Award category. This records finalist status, not an award win.
+
+- [Official finalists list](https://www.theglobalceoawards.com/shortlist/finalists)
+- [Nominee profile](https://www.theglobalceoawards.com/vote/n/332553)
 
 ## Press profile
 

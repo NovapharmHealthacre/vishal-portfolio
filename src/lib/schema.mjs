@@ -1,4 +1,4 @@
-import { company, person, profileModifiedDate, publicAppearances, publicFacts, publications, site, verificationDate } from '../data/entity.mjs';
+import { company, externalRecognition, person, profileModifiedDate, publicAppearances, publicFacts, publications, site, verificationDate } from '../data/entity.mjs';
 import { absolute, routeModified } from '../data/site.mjs';
 
 export const websiteSchema = () => ({
@@ -49,6 +49,11 @@ export const personSchema = () => ({
   knowsAbout: person.knowsAbout,
   sameAs: person.sameAs,
   subjectOf: [
+    {
+      '@type': 'WebPage',
+      url: externalRecognition.nomineeUrl,
+      name: 'The Global CEO Awards nominee profile',
+    },
     ...publications.map((publication) => ({
       '@type': 'Article',
       '@id': `${publication.english}#article`,
