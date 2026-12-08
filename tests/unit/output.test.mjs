@@ -152,6 +152,7 @@ test('public facts expose only approved public-safe records and canonical entity
     'https://www.wikidata.org/wiki/Q137660690',
     'https://find-and-update.company-information.service.gov.uk/officers/GCJvCvEf20rHFbzF_T9LKAGEJic/appointments',
     'https://novapharmhealthcare.com/leadership/vishal-chakravarty/',
+    'https://www.pharmaceuticalcommerce.com/authors/vishal-chakravarty',
   ]);
   assert.equal(facts.person.jobTitle, 'Chief Executive Officer');
   assert.equal(facts.person.givenName, 'Vishal');
