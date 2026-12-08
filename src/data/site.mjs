@@ -21,12 +21,12 @@ export const canonicalRoutes = Object.freeze([
 
 export const routeModified = Object.freeze({
   '/': '2026-10-04',
-  '/about/': '2026-10-04',
+  '/about/': '2026-12-08',
   '/ventures/': '2026-11-23',
   '/thinking/': '2026-10-04',
-  '/media/': '2026-11-23',
+  '/media/': '2026-12-08',
   '/speaking-partnerships/': '2026-10-04',
-  '/facts/': '2026-11-23',
+  '/facts/': '2026-12-08',
   '/contact/': '2026-10-04',
   '/privacy/': '2026-10-02',
 });
