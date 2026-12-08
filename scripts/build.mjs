@@ -97,15 +97,11 @@ const rssFeed = (articles) => `<?xml version="1.0" encoding="UTF-8"?>
 const portraitImageXml = () => `
     <image:image>
       <image:loc>${xmlEscape(new URL(person.image.path, site.origin).href)}</image:loc>
-      <image:title>${xmlEscape(person.image.name)}</image:title>
-      <image:caption>${xmlEscape(person.image.description)}</image:caption>
     </image:image>`;
 
 const iphexImageXml = () => `
     <image:image>
       <image:loc>${xmlEscape(new URL('/images/media/vishal-chakravarty-iphex-2026-working.webp', site.origin).href)}</image:loc>
-      <image:title>Vishal Chakravarty at iPHEX 2026</image:title>
-      <image:caption>Vishal Chakravarty reviewing meeting material during iPHEX 2026.</image:caption>
     </image:image>`;
 
 const sitemap = (articles) => {
